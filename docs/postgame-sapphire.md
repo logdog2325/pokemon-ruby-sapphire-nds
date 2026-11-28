@@ -239,7 +239,7 @@ Each is a small cave with braille on the back wall of its first room. Stand in f
 
 ### Battle Tower
 
-- Two rooms: **Lv. 50** (your Pokémon must be level 50 or lower; the opponents are level 50) and **Lv. 100** (any level; the opponents are level 100). Your Pokémon keep their own levels.
+- Two rooms: **Lv. 50** (any level; a Pokémon above Lv. 50 battles at Lv. 50, as in Black 2's Battle Subway; the opponents are level 50) and **Lv. 100** (any level; the opponents are level 100). Your Pokémon keep their own levels and gain no Exp. Points there.
 - Three Pokémon, no Eggs, no species twice and no held item twice. Not allowed: Mewtwo, Mew, Lugia, Ho-Oh, Celebi, Kyogre, Groudon, Rayquaza, Jirachi and Deoxys.
 - A challenge is seven battles in a row; your Pokémon are healed between battles. You can save and quit between battles and go on later.
 - Prize for each challenge won: one of HP Up, Protein, Iron, Calcium, Carbos or Zinc (at random) for your first 6 challenges in a row, then one of BrightPowder, White Herb, Quick Claw, Leftovers, Mental Herb, King's Rock, Focus Band, Scope Lens or Choice Band.

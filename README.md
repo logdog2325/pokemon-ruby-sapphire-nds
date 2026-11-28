@@ -20,6 +20,11 @@ Pokémon Ruby, Sapphire and Emerald, remade on the Nintendo DS inside Pokémon B
 
 **Pokémon Emerald NDS:** Team Magma and Team Aqua both chase their legendary Pokémon, and only Rayquaza can stop Groudon and Kyogre's clash over Sootopolis. Emerald's own maps, trainers, Gym puzzles and wild Pokémon, Steven's tag battle at the Space Center, Juan as Sootopolis' Gym Leader, and the Battle Frontier with all seven facilities.
 
+## New in Sapphire/Ruby NDS v21.1 and Emerald NDS v4.1
+
+- **Level 50 for everyone:** Emerald's Battle Pike and Battle Pyramid, and Sapphire/Ruby's Battle Tower, now take Pokémon above level 50 in their Level 50 challenges and battle them at 50. Your team keeps its real levels.
+- **Fixed on real DS, 2DS and 3DS:** Emerald's Battle Palace crash (and the same crash in the other Frontier facilities, the Battle Tents and Trainer Hill), the Battle Pyramid freezing on Rest, and people vanishing in Fortree City and at the top of Sky Pillar.
+
 ## New in Sapphire/Ruby NDS v21.0 and Emerald NDS v4.0
 
 - **Pokémon from other regions:** a new question from Professor Birch at the start. Say yes and Gen 4 and Gen 5 Pokémon live in every route, cave and sea alongside Hoenn's own, the Gym Leaders, Elite Four and Champion bring newer Pokémon of their types, and the Gen 4/5 starters hide very rarely. Already playing? An aide in Birch's lab switches it on.
@@ -87,7 +92,7 @@ More shots, with captions, are in [screenshots/](screenshots/).
    - size 536,870,912 bytes
    - CRC32 `D4427FD1`
    - SHA-1 `e51e6dfb8678a3d19dcd2a10691b96a569ca0abb`
-2. Download `Pokemon_Sapphire_NDS_v21.0.bps`, `Pokemon_Ruby_NDS_v21.0.bps` or `Pokemon_Emerald_NDS_v4.0.bps` from [Releases](../../releases).
+2. Download `Pokemon_Sapphire_NDS_v21.1.bps`, `Pokemon_Ruby_NDS_v21.1.bps` or `Pokemon_Emerald_NDS_v4.1.bps` from [Releases](../../releases).
 3. Apply it to your dump with a BPS patcher, such as [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) (in the browser), Floating IPS or beat.
    **Patch on a computer, not a phone.** Black 2 is a 512 MB game, and patching it takes more memory than a phone browser allows, so the patcher crashes or reloads. Patch on a Windows PC or Mac (Rom Patcher JS works in Chrome or Firefox), then copy the patched `.nds` to your phone.
 4. Play the patched `.nds` in an emulator such as melonDS, DraStic, DeSmuME or Delta (iPhone).
