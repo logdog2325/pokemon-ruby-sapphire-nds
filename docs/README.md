@@ -15,6 +15,7 @@ Made from the game's own data, so it matches the current release.
 
 - [The DexNav](dexnav.md)
 - [Start-of-game options](options.md)
+- [Mega Evolution (optional)](mega-evolution.md)
 - [The Fairy type (optional)](fairy-type.md)
 - [TMs and HMs](tms-and-hms.md)
 - [Trade evolutions](evolutions.md)

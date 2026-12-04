@@ -20,6 +20,12 @@ Pokémon Ruby, Sapphire and Emerald, remade on the Nintendo DS inside Pokémon B
 
 **Pokémon Emerald NDS:** Team Magma and Team Aqua both chase their legendary Pokémon, and only Rayquaza can stop Groudon and Kyogre's clash over Sootopolis. Emerald's own maps, trainers, Gym puzzles and wild Pokémon, Steven's tag battle at the Space Center, Juan as Sootopolis' Gym Leader, and the Battle Frontier with all seven facilities.
 
+## New in Sapphire/Ruby NDS v22.0 and Emerald NDS v5.0
+
+- **3D title screens:** Kyogre, Groudon and Rayquaza in 3D, from Omega Ruby and Alpha Sapphire's models. In Emerald, Rayquaza's arrival in Sootopolis plays in 3D too.
+- **Mega Evolution:** a new question from Professor Birch at the start. Say yes and Steven gives you a Key Stone and your starter's Mega Stone on Route 120, Mega Stones turn up all over Hoenn ([where](docs/mega-evolution.md)), and the Elite Four, Steven, Wally and the team leaders Mega Evolve too. Press Y or tap the MEGA button on the move screen. Already playing? A worker in Birch's lab switches it on.
+- **New player battle sprites:** Brendan by crueldude100 and May by Luckygirl88 (NEW sprite set), in each version's outfits. Fixed: trainers' back sprites floating above the bottom of the screen.
+
 ## New in Sapphire/Ruby NDS v21.1 and Emerald NDS v4.1
 
 - **Level 50 for everyone:** Emerald's Battle Pike and Battle Pyramid, and Sapphire/Ruby's Battle Tower, now take Pokémon above level 50 in their Level 50 challenges and battle them at 50. Your team keeps its real levels.
@@ -63,6 +69,7 @@ Already playing? Your save carries over: talk to Professor Birch in his lab to g
 - The DexNav from Omega Ruby and Alpha Sapphire on the touch screen: see which Pokémon live in each area and which you've caught, and search for hidden ones with perfect IVs, egg moves, hidden abilities and shiny chains ([how it works](docs/dexnav.md)).
 - Following Pokémon: your first Pokémon walks behind you. Birch asks about it in a new game, and the aide in his lab switches it on or off, on older saves too.
 - Pokémon from other regions: Gen 4 and Gen 5 Pokémon in every route, cave and sea, and newer teams for the Gym Leaders, Elite Four and Champion. Birch asks about it in a new game, and an aide in his lab switches it for older saves.
+- Mega Evolution: a Key Stone from Steven, Mega Stones around Hoenn ([where](docs/mega-evolution.md)), a MEGA button on the touch screen and trainers who Mega Evolve. Birch asks about it in a new game, and a worker in his lab switches it for older saves.
 - Field moves work without teaching HMs: just the badge and the HM in your Bag.
 - A Gen 6-style Exp. Share you switch on and off. Opponent levels are [scaled to match it](docs/levels.md).
 - Every trade evolution happens in-game, by level-up or by using an item.
@@ -92,7 +99,7 @@ More shots, with captions, are in [screenshots/](screenshots/).
    - size 536,870,912 bytes
    - CRC32 `D4427FD1`
    - SHA-1 `e51e6dfb8678a3d19dcd2a10691b96a569ca0abb`
-2. Download `Pokemon_Sapphire_NDS_v21.1.bps`, `Pokemon_Ruby_NDS_v21.1.bps` or `Pokemon_Emerald_NDS_v4.1.bps` from [Releases](../../releases).
+2. Download `Pokemon_Sapphire_NDS_v22.0.bps`, `Pokemon_Ruby_NDS_v22.0.bps` or `Pokemon_Emerald_NDS_v5.0.bps` from [Releases](../../releases).
 3. Apply it to your dump with a BPS patcher, such as [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) (in the browser), Floating IPS or beat.
    **Patch on a computer, not a phone.** Black 2 is a 512 MB game, and patching it takes more memory than a phone browser allows, so the patcher crashes or reloads. Patch on a Windows PC or Mac (Rom Patcher JS works in Chrome or Firefox), then copy the patched `.nds` to your phone.
 4. Play the patched `.nds` in an emulator such as melonDS, DraStic, DeSmuME or Delta (iPhone).
@@ -102,7 +109,7 @@ Use in-game saves. When you update to a new version, your save carries over, but
 
 ## Player guide
 
-The [player guide](docs/README.md) lists each version's wild Pokémon (including the ones that appear after the Champion), item locations and important trainers, plus the DexNav, the TMs and HMs, the Fairy type changes, the trade evolutions, the start-of-game options, how levels work with the Exp. Share, everything to do after the Hall of Fame (event islands, roaming legendaries, gifts, completing the Pokédex, rematches) and Emerald's Battle Frontier rules.
+The [player guide](docs/README.md) lists each version's wild Pokémon (including the ones that appear after the Champion), item locations and important trainers, plus the DexNav, Mega Evolution (every Mega Stone's place), the TMs and HMs, the Fairy type changes, the trade evolutions, the start-of-game options, how levels work with the Exp. Share, everything to do after the Hall of Fame (event islands, roaming legendaries, gifts, completing the Pokédex, rematches) and Emerald's Battle Frontier rules.
 
 ## Trading and battling with friends
 
@@ -128,13 +135,16 @@ The code that builds these games is open source (MIT License) at **[logdog2325/H
 - **Game Freak, Nintendo, Creatures and The Pokémon Company:** Pokémon Ruby, Sapphire, Emerald and Black 2.
 - **[pret](https://github.com/pret):** the pokeruby and pokeemerald decompilations (Emerald's maps, story, trainers and Battle Frontier come from pokeemerald).
 - **[pokebw2](https://github.com/fuddlesworth/pokebw2):** the Pokémon Black 2 / White 2 decompilation.
+- **Pokémon Omega Ruby and Alpha Sapphire:** the 3D Kyogre, Groudon and Rayquaza on the title screens and in Emerald's Sootopolis scene, converted for the DS. **Pokémon Ultra Moon:** the Mega Evolution effect.
 - **Emerald's own art and music:** Emerald's title screen, character outfits, Steven's battle back sprite and Emerald's new songs (including the 13 Battle Frontier songs) come from the original Pokémon Emerald, converted for the DS.
 
 Sprites (the NEW sprite set, chosen at the start of the game):
-- **hyo-oppa:** Brendan (overworld, battle front and back), Emerald's Brendan (battle front and back) and Wally (battle front).
+- **crueldude100:** Brendan's battle sprites (front and back), Emerald outfit, and their recolour to the Ruby/Sapphire outfit made for this hack.
+- **Luckygirl88:** May's battle sprites (front and back), Emerald outfit, and their recolour to the Ruby/Sapphire outfit made for this hack.
+- **hyo-oppa:** Brendan (overworld) and Wally (battle front).
 - **Kymotonian and Klein Studio:** Wally (overworld).
 - **Wolfang62:** Professor Birch (overworld).
-- **DiegoWT:** May and Archie (originally commissioned by Zailens and Kyledove); Shelly, the Pokémon Center nurse, the Cycling Triathletes, Aroma Lady, Rich Boy, Pokémon Ranger, Devon staff and the cook (overworld).
+- **DiegoWT:** May and Archie (overworld; originally commissioned by Zailens and Kyledove); Shelly, the Pokémon Center nurse, the Cycling Triathletes, Aroma Lady, Rich Boy, Pokémon Ranger, Devon staff and the cook (overworld).
 - **joojishibuki:** Maxie's battle sprite.
 - **Kimmylube** and **AzureAquarian:** Team Aqua and Team Magma grunts.
 - **PurpleZaffre:** most trainer overworlds (Youngster, Twins, School Kids, Picnicker, Camper, Swimmers, Tubers, Ace Trainers, Beauty, Lady, Parasol Lady, Bird Keeper, Battle Girl, Psychics, Ninja Boy, Bug Catcher, Bug Maniac, Poké Maniac, Collector, Pokémon Breeders, Gentleman, Black Belt, Triathletes, Fisherman, Hiker, Sailor), the scientists, the Mart clerk, Mom, Gabby, Ty and Maxie.
@@ -143,6 +153,15 @@ Sprites (the NEW sprite set, chosen at the start of the game):
 - **pokelustcompany:** Hex Maniac (overworld).
 - **ASalman:** 29 trainer battle sprites, made for HoennB2 (Youngster, Aroma Lady, Tubers, Ninja Boy, Gabby and Ty, Ruin Maniac, Picnicker, Fisherman, Poké Maniac, Collector, Rich Boy, Lady, Ace Trainers, Bug Maniac, Kindler, Battle Girl, Parasol Lady, Young Couple, Experts, Camper, Sailor, Dragon Tamer, Bird Keeper, Bug Catcher, Guitarist, Hex Maniac).
 - Shared on our Discord, artists still to be named: Lass and Poké Fans, and recolours of some sheets above.
+
+Mega Evolution:
+- **Battle code:** our own, shared with the developer's other Black 2 projects.
+- **Mega sprites and icons** (the set Boundless Black 2 uses), used with credit:
+  - **X/Y and ORAS Mega sprites:** the Smogon X/Y Sprite Project and Sun/Moon Sprite Project contributors.
+  - **Animated battle sprite frames:** the Animated Pokémon Sprites pack (Lucidious89, Caruban, Regis, Rod, kayzering; built on Golisopod User's Generation 8 Pack and Luka S.J.'s Elite Battle: DX) and the "Sprites Animados" contributors (Tenshi of War, DPertierra, Skyflyer, Hellfire_raptor and others).
+  - **Pokémon icons:** Alaguesia, harveydentmd, Marin, MapleBranchWing, Larry Turbo, leParagon, magnusbanette, StarrWolf, LuigiTKO, ezerart, JordanosArt, the DS Styled Gen 7+ Repository contributors, the Pokémon Shattered Light Team, Golisopod User, UberDunsparce and Caruban.
+  - **Item icons (Mega Stones, Key Stone):** BluRosie and the hg-engine contributors; msikma (PokeSprite).
+- Thanks to magickappy's **Boundless Black 2** for showing that Mega Evolution works on Black 2 (none of its code is used).
 
 Tools used:
 - **ds-decomp (dsd)** by AetiasHax: DS disassembly.
