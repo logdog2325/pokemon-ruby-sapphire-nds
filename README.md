@@ -20,6 +20,20 @@ Pokémon Ruby, Sapphire and Emerald, remade on the Nintendo DS inside Pokémon B
 
 **Pokémon Emerald NDS:** Team Magma and Team Aqua both chase their legendary Pokémon, and only Rayquaza can stop Groudon and Kyogre's clash over Sootopolis. Emerald's own maps, trainers, Gym puzzles and wild Pokémon, Steven's tag battle at the Space Center, Juan as Sootopolis' Gym Leader, and the Battle Frontier with all seven facilities.
 
+## New in Sapphire/Ruby NDS v23.0 and Emerald NDS v6.0
+
+- **Soaring:** after the Hall of Fame, catch Latias or Latios and it gives you the Eon Flute. Fly over Hoenn in 3D on Mega Latias or Mega Latios, as in Omega Ruby and Alpha Sapphire, land in any town or route you have been to, and battle the flocks of the sky ([how it works](docs/soaring.md)).
+- **Mirage spots:** 38 islands, forests, mountains and caves from Omega Ruby and Alpha Sapphire that you can only reach by Soaring, three of them each day, with their own wild Pokémon, items and legendaries from Sinnoh and Unova; the Town Map and the Pokédex show where you are on them. Sapphire meets Dialga, Thundurus and Zekrom first, Ruby Palkia, Tornadus and Reshiram, and then their counterparts; in Emerald it depends on whether you ride Latias or Latios ([the spots and their legendaries](docs/mirage-spots.md)).
+- **Autorun:** once you have the Running Shoes, a button on the touch screen switches it on: you run without holding B, and hold B to walk ([how it works](docs/options.md#autorun)).
+- **New trainer battle sprites by ASalman (NEW sprite set):** the Team Aqua and Team Magma grunts, Maxie, Archie and their admins, the Elite Four, Wally and Emerald's Frontier Brains; Archie and Tucker are animated. Wally has a new back sprite for the catching lesson.
+- **Brendan's battle front is back:** the NEW sprite set's Brendan front (and trainer card) is the one from before v22.0 again, by hyo-oppa, from your feedback. His new back sprite and May's new sprites stay.
+- **New buildings by ASalman:** Gen 4-style Pokémon Centers, Marts and Gyms in the towns, Lilycove's Contest Hall, and in Sapphire and Ruby the small Contest Halls of Slateport, Verdanturf and Fallarbor.
+- **Safari Zone:** the battle buttons are restyled after a mockup by C. Pariah.
+- **Emerald:** Rayquaza's 3D scene over Sootopolis is reworked (a standoff, the clash of the two beams, lightning, a slower pace), and Sootopolis falls silent while Rayquaza is on its way. With Unova music, the scene plays with its sound effects only.
+- **Fixed:** the ellipsis (…) sat too high in text; Pokémon met in Fiery Path, Jagged Pass, the Sealed Chamber, Sky Pillar, Faraway Island, Birth Island, Navel Rock, Magma Hideout and a few other places showed "Entralink" as their met location (Pokémon caught before keep it; PKHeX can fix them); Gen 3 key items such as the fossils, the Go-Goggles, the Devon Scope, the tickets and the orbs could be thrown away or given to a Pokémon to hold; using the Pokéblock Case from the Bag left both screens black (it can now also be registered to Y); the Y list showed Black 2's names for registered items (Bicycle, Dowsing MCHN, Xtransceiver); Mt. Pyre's floors, Route 121's Safari Zone entrance, two houses in Oldale and Lilycove's department store elevator had the wrong place names; the "Safari Zone" banner now shows as you arrive; the Day-Care Man now waits at the Route 117 fence when an Egg is ready; the Cycling Road challenge works as in Gen 3 (timer, collisions, rating and your record on the sign). In Emerald: the Battle Frontier's place name said "Battle Tower", the Trainer Hill's "Route 111" and the League's second floor's "Route 130"; the Town Map showed no marker in Mirage Tower, the Desert Underpass, the Magma Hideout, Artisan Cave and underwater; the Pokédex now counts Emerald's own wild areas (13 Pokémon no longer "Area Unknown", such as Ditto on Route 114); Y no longer uses registered items in the Battle Pyramid and the Battle Pike.
+
+Already playing? Your save carries over (emulator save states don't). The Eon Flute comes as soon as your save has a Latias or Latios caught.
+
 ## New in Sapphire/Ruby NDS v22.0 and Emerald NDS v5.0
 
 - **3D title screens:** Kyogre, Groudon and Rayquaza in 3D, from Omega Ruby and Alpha Sapphire's models. In Emerald, Rayquaza's arrival in Sootopolis plays in 3D too.
@@ -74,7 +88,9 @@ Already playing? Your save carries over: talk to Professor Birch in his lab to g
 - A Gen 6-style Exp. Share you switch on and off. Opponent levels are [scaled to match it](docs/levels.md).
 - Every trade evolution happens in-game, by level-up or by using an item.
 - Emerald's event islands (Southern Island, Faraway Island, Birth Island and Navel Rock) unlock in-game, no Mystery Gift needed.
-- A bigger post-game: the National Dex, seven roaming legendaries, Jirachi, Celebi, Mirage Island and Altering Cave. After the Champion each version's Hoenn Pokédex can be completed without trading, and legendaries you didn't catch come back after the next Hall of Fame.
+- Soaring on Mega Latias or Mega Latios with the Eon Flute, as in Omega Ruby and Alpha Sapphire, and the Mirage spots you can only reach that way ([Soaring](docs/soaring.md), [Mirage spots](docs/mirage-spots.md)).
+- Autorun: a touch screen button to run without holding B, as in HeartGold and SoulSilver.
+- A bigger post-game: the National Dex, seven roaming legendaries, Jirachi, Celebi, Mirage Island, Altering Cave and the Mirage spots' legendaries from Sinnoh and Unova. After the Champion each version's Hoenn Pokédex can be completed without trading, and legendaries you didn't catch come back after the next Hall of Fame.
 - Your choice at the start of the adventure: the Fairy type (with Gen 6's type chart and new Fairy moves), modern or classic physical/special split, and Hoenn's original soundtrack (played on Black 2's instruments) or Black 2's music.
 - The Hoenn Battle Tower, and the Pokémon World Tournament on the Battle Tower island.
 - The Hoenn town map and Pokédex.
@@ -99,7 +115,7 @@ More shots, with captions, are in [screenshots/](screenshots/).
    - size 536,870,912 bytes
    - CRC32 `D4427FD1`
    - SHA-1 `e51e6dfb8678a3d19dcd2a10691b96a569ca0abb`
-2. Download `Pokemon_Sapphire_NDS_v22.0.bps`, `Pokemon_Ruby_NDS_v22.0.bps` or `Pokemon_Emerald_NDS_v5.0.bps` from [Releases](../../releases).
+2. Download `Pokemon_Sapphire_NDS_v23.0.bps`, `Pokemon_Ruby_NDS_v23.0.bps` or `Pokemon_Emerald_NDS_v6.0.bps` from [Releases](../../releases).
 3. Apply it to your dump with a BPS patcher, such as [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) (in the browser), Floating IPS or beat.
    **Patch on a computer, not a phone.** Black 2 is a 512 MB game, and patching it takes more memory than a phone browser allows, so the patcher crashes or reloads. Patch on a Windows PC or Mac (Rom Patcher JS works in Chrome or Firefox), then copy the patched `.nds` to your phone.
 4. Play the patched `.nds` in an emulator such as melonDS, DraStic, DeSmuME or Delta (iPhone).
@@ -109,7 +125,7 @@ Use in-game saves. When you update to a new version, your save carries over, but
 
 ## Player guide
 
-The [player guide](docs/README.md) lists each version's wild Pokémon (including the ones that appear after the Champion), item locations and important trainers, plus the DexNav, Mega Evolution (every Mega Stone's place), the TMs and HMs, the Fairy type changes, the trade evolutions, the start-of-game options, how levels work with the Exp. Share, everything to do after the Hall of Fame (event islands, roaming legendaries, gifts, completing the Pokédex, rematches) and Emerald's Battle Frontier rules.
+The [player guide](docs/README.md) lists each version's wild Pokémon (including the ones that appear after the Champion), item locations and important trainers, plus the DexNav, Soaring and the Mirage spots (their wild Pokémon, items and legendaries), Mega Evolution (every Mega Stone's place), the TMs and HMs, the Fairy type changes, the trade evolutions, the start-of-game options, how levels work with the Exp. Share, everything to do after the Hall of Fame (event islands, roaming legendaries, gifts, completing the Pokédex, rematches) and Emerald's Battle Frontier rules.
 
 ## Trading and battling with friends
 
@@ -135,24 +151,27 @@ The code that builds these games is open source (MIT License) at **[logdog2325/H
 - **Game Freak, Nintendo, Creatures and The Pokémon Company:** Pokémon Ruby, Sapphire, Emerald and Black 2.
 - **[pret](https://github.com/pret):** the pokeruby and pokeemerald decompilations (Emerald's maps, story, trainers and Battle Frontier come from pokeemerald).
 - **[pokebw2](https://github.com/fuddlesworth/pokebw2):** the Pokémon Black 2 / White 2 decompilation.
-- **Pokémon Omega Ruby and Alpha Sapphire:** the 3D Kyogre, Groudon and Rayquaza on the title screens and in Emerald's Sootopolis scene, converted for the DS. **Pokémon Ultra Moon:** the Mega Evolution effect.
+- **Pokémon Omega Ruby and Alpha Sapphire:** the 3D Kyogre, Groudon and Rayquaza on the title screens and in Emerald's Sootopolis scene; Soaring's Mega Latias and Mega Latios with their flight animations, Brendan and May riding them, the sky, the map of Hoenn and the soaring music; and the Mirage spots' layouts; converted for the DS. **Pokémon Ultra Moon:** the Mega Evolution effect.
 - **Emerald's own art and music:** Emerald's title screen, character outfits, Steven's battle back sprite and Emerald's new songs (including the 13 Battle Frontier songs) come from the original Pokémon Emerald, converted for the DS.
 
 Sprites (the NEW sprite set, chosen at the start of the game):
-- **crueldude100:** Brendan's battle sprites (front and back), Emerald outfit, and their recolour to the Ruby/Sapphire outfit made for this hack.
+- **crueldude100:** Brendan's battle back sprite (the throw), Emerald outfit, and its recolour to the Ruby/Sapphire outfit made for this hack.
 - **Luckygirl88:** May's battle sprites (front and back), Emerald outfit, and their recolour to the Ruby/Sapphire outfit made for this hack.
-- **hyo-oppa:** Brendan (overworld) and Wally (battle front).
+- **hyo-oppa:** Brendan (overworld and battle front).
 - **Kymotonian and Klein Studio:** Wally (overworld).
 - **Wolfang62:** Professor Birch (overworld).
 - **DiegoWT:** May and Archie (overworld; originally commissioned by Zailens and Kyledove); Shelly, the Pokémon Center nurse, the Cycling Triathletes, Aroma Lady, Rich Boy, Pokémon Ranger, Devon staff and the cook (overworld).
-- **joojishibuki:** Maxie's battle sprite.
 - **Kimmylube** and **AzureAquarian:** Team Aqua and Team Magma grunts.
 - **PurpleZaffre:** most trainer overworlds (Youngster, Twins, School Kids, Picnicker, Camper, Swimmers, Tubers, Ace Trainers, Beauty, Lady, Parasol Lady, Bird Keeper, Battle Girl, Psychics, Ninja Boy, Bug Catcher, Bug Maniac, Poké Maniac, Collector, Pokémon Breeders, Gentleman, Black Belt, Triathletes, Fisherman, Hiker, Sailor), the scientists, the Mart clerk, Mom, Gabby, Ty and Maxie.
 - **izzyvicious:** Drake, Phoebe, Sidney, Courtney and the Frontier Brains (overworld).
 - **brawlzilla:** Dragon Tamer, Kindler and the Experts (overworld).
 - **pokelustcompany:** Hex Maniac (overworld).
-- **ASalman:** 29 trainer battle sprites, made for HoennB2 (Youngster, Aroma Lady, Tubers, Ninja Boy, Gabby and Ty, Ruin Maniac, Picnicker, Fisherman, Poké Maniac, Collector, Rich Boy, Lady, Ace Trainers, Bug Maniac, Kindler, Battle Girl, Parasol Lady, Young Couple, Experts, Camper, Sailor, Dragon Tamer, Bird Keeper, Bug Catcher, Guitarist, Hex Maniac).
+- **ASalman:** 29 trainer battle sprites, made for HoennB2 (Youngster, Aroma Lady, Tubers, Ninja Boy, Gabby and Ty, Ruin Maniac, Picnicker, Fisherman, Poké Maniac, Collector, Rich Boy, Lady, Ace Trainers, Bug Maniac, Kindler, Battle Girl, Parasol Lady, Young Couple, Experts, Camper, Sailor, Dragon Tamer, Bird Keeper, Bug Catcher, Guitarist, Hex Maniac), and 22 more: the Team Aqua and Team Magma grunts, Maxie, Archie, Tabitha, Courtney, Shelly, Matt, the Elite Four, Wally and the Frontier Brains, with Wally's battle back sprite.
 - Shared on our Discord, artists still to be named: Lass and Poké Fans, and recolours of some sheets above.
+
+Buildings and interface:
+- **ASalman:** the Pokémon Center, Mart, Gym and Contest Hall buildings, made for HoennB2.
+- **C. Pariah:** the mockup the Safari Zone's battle buttons are styled after.
 
 Mega Evolution:
 - **Battle code:** our own, shared with the developer's other Black 2 projects.

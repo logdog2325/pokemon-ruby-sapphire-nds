@@ -14,6 +14,8 @@ Made from the game's own data, so it matches the current release.
 | Levels and the Exp. Share | [Sapphire](levels.md) | [Ruby](levels.md) | [Emerald](levels.md) |
 
 - [The DexNav](dexnav.md)
+- [Soaring (the Eon Flute)](soaring.md)
+- [Mirage spots](mirage-spots.md)
 - [Start-of-game options](options.md)
 - [Mega Evolution (optional)](mega-evolution.md)
 - [The Fairy type (optional)](fairy-type.md)

@@ -51,11 +51,11 @@ The bonuses are decided when the search starts, so the battle's Pokémon is the 
 
 ## Sneaking
 
-Walk to it. If you run (holding B) or ride your Bicycle within 3 steps of the spot, the Pokémon runs off ("It ran off! Move more slowly.") and your chain ends.
+Walk to it. If you run (holding B) or ride your Bicycle within 3 steps of the spot, the Pokémon runs off ("It ran off! Move more slowly.") and your chain ends. Autorun ([below](#good-to-know)) pauses while a Pokémon hides, so you walk; holding B still runs.
 
 ## Search levels
 
-Every species has its own search level. It goes up by 1 each time you catch or knock out a Pokémon of that species found with the DexNav (the tutorial's counts too), up to 255. The Found and Hidden screens show it. A higher search level shows more on the Hidden screen ([above](#the-screen)) and gives better bonuses. Saves from older versions start every species at 0. The Pokémon from other regions (an [option](options.md)) have no search level of their own: they always search at level 0, with its bonuses, however many you find.
+Every species has its own search level. It goes up by 1 each time you catch or knock out a Pokémon of that species found with the DexNav (the tutorial's counts too), up to 255. The Found and Hidden screens show it. A higher search level shows more on the Hidden screen ([above](#the-screen)) and gives better bonuses. Saves from older versions start every species at 0. The Pokémon from other regions (an [option](options.md)) have no search level of their own: they always search at level 0, with its bonuses, however many you find. On the [Mirage spots](mirage-spots.md) the DexNav works as everywhere, but some of their Pokémon (Audino, Cherrim, Cofagrigus, Darmanitan, Elekid, Excadrill, Forretress, Glameow, Happiny, Klink, Kricketune, Larvesta, Magby, Maractus, Minccino, Munna, Onix, Persian, Petilil, Porygon, Purugly, Rufflet, Slowpoke, Tangela, Tynamo, Unown, Venomoth, Vullaby and Zebstrika) have no search level of their own either and always search at level 0.
 
 ## Bonuses
 
@@ -96,3 +96,4 @@ Every wild Pokémon has a 1 in 8,192 chance to be shiny. A DexNav Pokémon gets 
 - It works with saves from older versions: talk to Prof. Birch to get it ([above](#getting-it)).
 - In the Safari Zone a search costs only the steps you walk, and the Pokémon it finds is a Safari battle like the others there (Ball, Pokéblock, Go Near, Run); one you catch keeps its bonuses ([Sapphire](wild-pokemon-sapphire.md#safari-zone-rules), [Ruby](wild-pokemon-ruby.md#safari-zone-rules), [Emerald](wild-pokemon-emerald.md#safari-zone-rules)).
 - Searching never changes the normal wild Pokémon: walking in the grass without a search is as before, and the [wild Pokémon pages](README.md) show the same tables.
+- **Autorun:** once you have the Running Shoes, a round button sits in the touch screen's bottom bar, left of the back button. Tap it to switch autorun on or off ([how it works](options.md#autorun)).

@@ -9,7 +9,7 @@ Before your adventure starts, Professor Birch asks nine questions. Your answers 
 |---|---|---|
 | The Fairy type | Yes / No | Yes: the Fairy type, Gen 6's type chart, new Fairy moves ([details](fairy-type.md)). No: Black 2's types. |
 | Physical / special | Each move's own / By type | Modern split (each move is physical or special), or the classic Gen 3 rule (the move's type decides). |
-| Music | Hoenn / Unova | Hoenn's original soundtrack played on Black 2's instruments, or Black 2's music. |
+| Music | Hoenn / Unova | Hoenn's original soundtrack played on Black 2's instruments, or Black 2's music. (Emerald: Sootopolis falls silent while Rayquaza is on its way, with either answer; in the 3D Rayquaza scene there the music comes in with the Hoenn answer, and with Unova the scene has its sound effects only.) |
 | Character sprites | Classic / New | The Gen 3 style sprites, or new Gen 5 style ones made by community artists: overworld sprites, and battle sprites for many trainers. |
 | Seasons | Yes / No | Yes: Black 2's seasons follow the month on your DS clock (spring: Jan/May/Sep, summer: Feb/Jun/Oct, autumn: Mar/Jul/Nov, winter: Apr/Aug/Dec). No: summer all year, as in Ruby and Sapphire. |
 | The Exp. Share | Yes / No | Yes: you start with the Exp. Share in your Key Items, switched on: Pokémon that don't battle still gain Exp. Points. Use it in the Bag to switch it off or on. No: Mr. Stone gives it to you in Rustboro after you deliver his Letter, as in the original games. |
@@ -18,3 +18,13 @@ Before your adventure starts, Professor Birch asks nine questions. Your answers 
 | Mega Evolution | Yes / No | Birch: "Researchers say some Pokémon can transform in the heat of battle, thanks to a stone they hold and a Key Stone their Trainer carries! Would you like to see Mega Evolution on your adventure?" Yes: Mega Evolution, as in Omega Ruby and Alpha Sapphire. On Route 120 Steven gives you a Key Stone and your starter's Mega Stone; the other Mega Stones are found around Hoenn or given to you by people ([where](mega-evolution.md)), and some trainers Mega Evolve their Pokémon too. In battle, press Y or tap the Mega button on the move screen (not in link battles). No: no Mega Evolution, as in the original games. A worker in the top-left corner of Birch's lab switches this on or off at any time, on saves from older versions too (if your save was made inside the lab, step outside and back in once to meet them). Switched on after Steven's Route 120 scene, the worker gives you the Key Stone and your starter's Mega Stone; the Mega Stones you haven't found yet appear in their places, and the people who give one still do. Switched off, your Mega Stones stay in your Bag but do nothing. |
 
 The Pokémon from other regions are not in the Hoenn Pokédex (its 202 Pokémon stay as they are): catching one registers it without a number, and it shows in the National Pokédex after the Hall of Fame.
+
+## Autorun
+
+Not a question but a button: once you have the Running Shoes, a round button sits in the touch screen's bottom bar (on the [DexNav](dexnav.md), left of the back button). Tap it to switch autorun on (lit blue) or off (grey). It starts off, on saves from older versions too, and your choice is saved with your game.
+
+- **On:** you run without holding B, and holding B walks, as in HeartGold and SoulSilver. **Off:** hold B to run, as before.
+- It works where the original game lets you run: in Sapphire and Ruby everywhere but inside buildings; in Emerald wherever Emerald itself allows it (outdoors, in caves and in a few big buildings). The [Mirage spots](mirage-spots.md) count as outdoors and caves.
+- Only on foot: not on the Bicycle, while surfing or underwater.
+- Standing still, pressing a new direction turns you on the spot first, as when walking.
+- It pauses while a Pokémon the DexNav found is hiding, so you don't scare it off.

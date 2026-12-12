@@ -371,3 +371,41 @@ Berry trees work as in Gen 3: pick a ripe tree, then plant any berry in the soft
 
 - Items: Full Heal, Full Heal
 - Hidden: Elixir, Max Repel, Elixir, Max Repel
+
+## Mirage spots
+
+Reached by [Soaring](soaring.md), a few spots a day ([which](mirage-spots.md)). One item ball on each spot that has one (a cave's is inside it), picked up once:
+
+- Crescent Isle (south of Ever Grande City): Stardust
+- Mirage Forest (east of Mossdeep City): Green Shard (behind a tree to Cut)
+- Mirage Forest (north of Route 124): Max Revive
+- Mirage Forest (west of Route 114): Calcium
+- Mirage Forest (north of Lilycove City): Hyper Potion
+- Mirage Forest (south of Route 132): Iron (behind a tree to Cut)
+- Mirage Forest (west of Route 105): Max Elixir
+- Mirage Forest (south of Route 109): Full Restore
+- Mirage Forest (north of Route 111): TM74 Gyro Ball
+- Mirage Cave (west of Route 115): Yellow Shard (behind a Rock Smash rock)
+- Mirage Cave (north of Fortree City): Carbos (behind a Strength boulder)
+- Mirage Cave (south of Route 131): Full Heal
+- Mirage Cave (south of Route 107): Max Ether
+- Mirage Cave (north of Route 124): PP Up
+- Mirage Cave (north of Route 132): Big Pearl
+- Mirage Cave (south-east of Route 129): Rare Candy
+- Mirage Cave (north of Fallarbor Town): TM95 Snarl
+- Mirage Island (west of Route 104): Ether
+- Mirage Island (south of Route 134): TM66 Payback (behind a Rock Smash rock)
+- Mirage Island (north of Route 124): Max Elixir
+- Mirage Island (west of Dewford Town): Big Pearl
+- Mirage Island (south of Pacifidlog Town): TM90 Substitute (behind a Rock Smash rock)
+- Mirage Island (south of Route 132): Rare Candy (behind a tree to Cut)
+- Mirage Island (north of Route 113): Star Piece
+- Mirage Island (north of Route 125): TM91 Flash Cannon
+- Mirage Mountain (west of Route 104): Protein
+- Mirage Mountain (north of Lilycove City): TM84 Poison Jab
+- Mirage Mountain (north-east of Route 125): Red Shard
+- Mirage Mountain (south of Route 131): Max Revive
+- Mirage Mountain (east of Route 125): Rare Candy
+- Mirage Mountain (south of Route 129): Blue Shard
+- Mirage Mountain (south-east of Route 129): Full Restore
+- Mirage Mountain (north of Route 125): Zinc (behind a Rock Smash rock)

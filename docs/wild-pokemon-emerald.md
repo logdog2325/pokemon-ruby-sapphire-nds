@@ -119,6 +119,7 @@ Levels above 24 are raised to go with the Exp. Share (levels up to 24 are unchan
 - [Victory Road 1F](#victory-road-1f) (other regions)
 - [Victory Road B1F](#victory-road-b1f) (changes after the Champion, other regions)
 - [Victory Road B2F](#victory-road-b2f) (changes after the Champion, other regions)
+- [Mirage spots](#mirage-spots) (reached by Soaring)
 
 ## Route 101
 
@@ -5083,6 +5084,328 @@ New with Pokémon from other regions: Basculin (Red-Striped).
 | Whiscash | 38-49 | 5% |
 
 New with Pokémon from other regions: Basculin (Red-Striped).
+
+## Mirage spots
+
+Small islands, forests, mountains and caves that you reach only by [Soaring](soaring.md) with the Eon Flute, a few each day ([Mirage spots](mirage-spots.md)). Their wild Pokémon are Omega Ruby and Alpha Sapphire's (the same in every version), at levels 39-41. A cave's wild Pokémon live inside it. The spots' Pokémon from Sinnoh and Unova are there whatever your answer to Professor Birch's question about Pokémon from other regions.
+
+### Mirage Forest (east of Mossdeep City)
+
+**Grass and cave floor**
+
+| Pokémon | Level | Chance |
+|---|---|---|
+| Tangela | 39-41 | 30% |
+| Sunkern | 39-41 | 30% |
+| Glameow | 39-41 | 30% |
+| Minccino | 39-41 | 10% |
+
+### Mirage Forest (north of Route 124)
+
+**Grass and cave floor**
+
+| Pokémon | Level | Chance |
+|---|---|---|
+| Tangela | 39-41 | 30% |
+| Sunkern | 39-41 | 30% |
+| Purugly | 39-41 | 30% |
+| Vulpix | 39-41 | 10% |
+
+### Mirage Forest (west of Route 114)
+
+**Grass and cave floor**
+
+| Pokémon | Level | Chance |
+|---|---|---|
+| Tangela | 39-41 | 30% |
+| Sunkern | 39-41 | 30% |
+| Purugly | 39-41 | 30% |
+| Petilil | 39-41 | 10% |
+
+### Mirage Forest (north of Lilycove City)
+
+**Grass and cave floor**
+
+| Pokémon | Level | Chance |
+|---|---|---|
+| Tangela | 39-41 | 30% |
+| Sunkern | 39-41 | 30% |
+| Purugly | 39-41 | 30% |
+| Cherrim | 39-41 | 10% |
+
+### Mirage Forest (south of Route 132)
+
+**Grass and cave floor**
+
+| Pokémon | Level | Chance |
+|---|---|---|
+| Sunkern | 39-41 | 60% |
+| Petilil | 39-41 | 30% |
+| Audino | 39-41 | 10% |
+
+### Mirage Forest (west of Route 105)
+
+**Grass and cave floor**
+
+| Pokémon | Level | Chance |
+|---|---|---|
+| Forretress | 39-41 | 60% |
+| Happiny | 39-41 | 40% |
+
+### Mirage Forest (south of Route 109)
+
+**Grass and cave floor**
+
+| Pokémon | Level | Chance |
+|---|---|---|
+| Audino | 39-41 | 90% |
+| Sunkern | 39-41 | 10% |
+
+### Mirage Forest (north of Route 111)
+
+**Grass and cave floor**
+
+| Pokémon | Level | Chance |
+|---|---|---|
+| Kricketune | 39-41 | 60% |
+| Larvesta | 39-41 | 40% |
+
+### Mirage Cave (west of Route 115)
+
+**Grass and cave floor**
+
+| Pokémon | Level | Chance |
+|---|---|---|
+| Klink | 39-41 | 60% |
+| Tynamo | 39-41 | 40% |
+
+### Mirage Cave (north of Fortree City)
+
+**Grass and cave floor**
+
+| Pokémon | Level | Chance |
+|---|---|---|
+| Tynamo | 39-41 | 30% |
+| Klink | 39-41 | 30% |
+| Excadrill | 39-41 | 30% |
+| Onix | 39-41 | 10% |
+
+### Mirage Cave (south of Route 131)
+
+**Grass and cave floor**
+
+| Pokémon | Level | Chance |
+|---|---|---|
+| Tynamo | 39-41 | 60% |
+| Cofagrigus | 39-41 | 30% |
+| Slowpoke | 39-41 | 10% |
+
+### Mirage Cave (south of Route 107)
+
+**Grass and cave floor**
+
+| Pokémon | Level | Chance |
+|---|---|---|
+| Unown | 39-41 | 100% |
+
+### Mirage Cave (north of Route 124)
+
+**Grass and cave floor**
+
+| Pokémon | Level | Chance |
+|---|---|---|
+| Klink | 39-41 | 60% |
+| Cofagrigus | 39-41 | 40% |
+
+### Mirage Cave (north of Route 132)
+
+**Grass and cave floor**
+
+| Pokémon | Level | Chance |
+|---|---|---|
+| Ditto | 39-41 | 40% |
+| Tynamo | 39-41 | 30% |
+| Excadrill | 39-41 | 30% |
+
+### Mirage Cave (south-east of Route 129)
+
+**Grass and cave floor**
+
+| Pokémon | Level | Chance |
+|---|---|---|
+| Tynamo | 39-41 | 60% |
+| Onix | 39-41 | 40% |
+
+### Mirage Cave (north of Fallarbor Town)
+
+**Grass and cave floor**
+
+| Pokémon | Level | Chance |
+|---|---|---|
+| Tynamo | 39-41 | 60% |
+| Slowpoke | 39-41 | 40% |
+
+### Mirage Island (west of Route 104)
+
+**Grass and cave floor**
+
+| Pokémon | Level | Chance |
+|---|---|---|
+| Zebstrika | 39-41 | 30% |
+| Xatu | 39-41 | 30% |
+| Venomoth | 39-41 | 30% |
+| Darmanitan | 39-41 | 10% |
+
+### Mirage Island (south of Route 134)
+
+**Grass and cave floor**
+
+| Pokémon | Level | Chance |
+|---|---|---|
+| Zebstrika | 39-41 | 30% |
+| Xatu | 39-41 | 30% |
+| Venomoth | 39-41 | 30% |
+| Maractus | 39-41 | 10% |
+
+### Mirage Island (north of Route 124)
+
+**Grass and cave floor**
+
+| Pokémon | Level | Chance |
+|---|---|---|
+| Zebstrika | 39-41 | 30% |
+| Xatu | 39-41 | 30% |
+| Venomoth | 39-41 | 30% |
+| Persian | 39-41 | 10% |
+
+### Mirage Island (west of Dewford Town)
+
+**Grass and cave floor**
+
+| Pokémon | Level | Chance |
+|---|---|---|
+| Zebstrika | 39-41 | 30% |
+| Xatu | 39-41 | 30% |
+| Venomoth | 39-41 | 30% |
+| Tangela | 39-41 | 10% |
+
+### Mirage Island (south of Pacifidlog Town)
+
+**Grass and cave floor**
+
+| Pokémon | Level | Chance |
+|---|---|---|
+| Audino | 39-41 | 90% |
+| Xatu | 39-41 | 10% |
+
+### Mirage Island (south of Route 132)
+
+**Grass and cave floor**
+
+| Pokémon | Level | Chance |
+|---|---|---|
+| Munna | 39-41 | 60% |
+| Ditto | 39-41 | 40% |
+
+### Mirage Island (north of Route 113)
+
+**Grass and cave floor**
+
+| Pokémon | Level | Chance |
+|---|---|---|
+| Darmanitan | 39-41 | 60% |
+| Larvesta | 39-41 | 40% |
+
+### Mirage Island (north of Route 125)
+
+**Grass and cave floor**
+
+| Pokémon | Level | Chance |
+|---|---|---|
+| Purugly | 39-41 | 60% |
+| Porygon | 39-41 | 40% |
+
+### Mirage Mountain (west of Route 104)
+
+**Grass and cave floor**
+
+| Pokémon | Level | Chance |
+|---|---|---|
+| Kricketune | 39-41 | 30% |
+| Forretress | 39-41 | 30% |
+| Donphan | 39-41 | 30% |
+| Stantler | 39-41 | 10% |
+
+### Mirage Mountain (north of Lilycove City)
+
+**Grass and cave floor**
+
+| Pokémon | Level | Chance |
+|---|---|---|
+| Kricketune | 39-41 | 30% |
+| Forretress | 39-41 | 30% |
+| Donphan | 39-41 | 30% |
+| Rufflet | 39-41 | 10% |
+
+### Mirage Mountain (north-east of Route 125)
+
+**Grass and cave floor**
+
+| Pokémon | Level | Chance |
+|---|---|---|
+| Kricketune | 39-41 | 30% |
+| Forretress | 39-41 | 30% |
+| Donphan | 39-41 | 30% |
+| Vullaby | 39-41 | 10% |
+
+### Mirage Mountain (south of Route 131)
+
+**Grass and cave floor**
+
+| Pokémon | Level | Chance |
+|---|---|---|
+| Kricketune | 39-41 | 30% |
+| Forretress | 39-41 | 30% |
+| Donphan | 39-41 | 30% |
+| Girafarig | 39-41 | 10% |
+
+### Mirage Mountain (east of Route 125)
+
+**Grass and cave floor**
+
+| Pokémon | Level | Chance |
+|---|---|---|
+| Darmanitan | 39-41 | 60% |
+| Magby | 39-41 | 40% |
+
+### Mirage Mountain (south of Route 129)
+
+**Grass and cave floor**
+
+| Pokémon | Level | Chance |
+|---|---|---|
+| Zebstrika | 39-41 | 60% |
+| Elekid | 39-41 | 40% |
+
+### Mirage Mountain (south-east of Route 129)
+
+**Grass and cave floor**
+
+| Pokémon | Level | Chance |
+|---|---|---|
+| Xatu | 39-41 | 60% |
+| Munna | 39-41 | 30% |
+| Porygon | 39-41 | 10% |
+
+### Mirage Mountain (north of Route 125)
+
+**Grass and cave floor**
+
+| Pokémon | Level | Chance |
+|---|---|---|
+| Audino | 39-41 | 60% |
+| Happiny | 39-41 | 30% |
+| Tangela | 39-41 | 10% |
 
 ## Safari Zone rules
 

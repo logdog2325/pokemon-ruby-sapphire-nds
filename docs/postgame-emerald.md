@@ -27,6 +27,8 @@ What there is to do once you have entered the Hall of Fame: the event islands an
 | [Diploma](#gifts) | Cove Lily Motel 2F, Lilycove City | all Hoenn Pokédex Pokémon caught |
 | [Altering Cave](#altering-cave) | Route 103 | after the Hall of Fame |
 | [Mirage Island](#mirage-island) | Route 130 | some days, any time in the game |
+| [Eon Flute (Soaring)](#soaring-and-the-mirage-spots) | from the Latias or Latios you catch | after you catch Latias or Latios |
+| [Mirage spots and their legendaries](#soaring-and-the-mirage-spots) | in the sky, by Soaring | 3 spots a day |
 | [Steven's Cave](#stevens-cave) | Meteor Falls | after the Hall of Fame |
 | [Terra Cave and Marine Cave (Groudon, Kyogre)](#terra-cave-and-marine-cave) | Weather Institute, Route 119 | after the Hall of Fame |
 | [Desert Underpass](#desert-underpass) | Route 114 | after the Hall of Fame |
@@ -164,6 +166,7 @@ A legendary Pokémon that you ran from, lost to or knocked out comes back after 
 - **Regirock, Regice and Registeel** in their chambers ([the Sealed Chamber](#the-sealed-chamber)).
 - **Rayquaza** at the top of the Sky Pillar: if you run away or lose, it is there again on your next visit; if you knock it out, it is back after your next Hall of Fame.
 - **Groudon** and **Kyogre**: if you knock one out, the Weather Institute reports its weather again after your next Hall of Fame, and its cave holds it again ([Terra Cave and Marine Cave](#terra-cave-and-marine-cave)).
+- **The legendaries of the sky and the Mirage spots** ([below](#soaring-and-the-mirage-spots)): if you run away or lose, it is still there next time; if you knock it out, it is back after your next Hall of Fame.
 
 "Caught" means that your Pokédex shows it as caught (one you got in a trade counts too). This works on saves from older versions as well: a legendary you lost there comes back after your next Hall of Fame.
 
@@ -222,6 +225,60 @@ After the Hall of Fame the two workers at the east edge of the Safari Zone's fir
 ### Artisan Cave
 
 On the Battle Frontier island: a cave between its east and west halves, with wild Smeargle (Lv 44-55) ([wild Pokémon](wild-pokemon-emerald.md#artisan-cave-1f--artisan-cave-b1f)).
+
+## Soaring and the Mirage spots
+
+Catch Latias or Latios (the [roaming one](#roaming-legendaries) or the one on [Southern Island](#southern-island)) and it gives you the **Eon Flute** right after the battle. Play it outdoors to fly over Hoenn on Mega Latias or Mega Latios ([Soaring](soaring.md)): land in any town or route you have been to, battle the flocks of the sky, and visit the [Mirage spots](mirage-spots.md), 3 new ones each day, with Omega Ruby and Alpha Sapphire's wild Pokémon ([wild Pokémon](wild-pokemon-emerald.md#mirage-spots)) and items ([items](items-emerald.md#mirage-spots)).
+
+Legendary Pokémon from Sinnoh and Unova wait in the sky and on some of the Mirage spots when you have what they ask for ([details](mirage-spots.md#legendaries)). Caught: gone for good. Knocked out: back after your next Hall of Fame.
+
+**When you ride Latias:**
+
+| Pokémon | Level | Where | You need | When |
+|---|---|---|---|---|
+| Dialga | 55 | the rift in the sky | Uxie, Mesprit and Azelf in your party | any time |
+| Palkia | 55 | the rift in the sky | Uxie, Mesprit and Azelf in your party; after you have caught Dialga | any time |
+| Giratina | 55 | the rift in the sky | Dialga and Palkia in your party | any time |
+| Thundurus | 55 | the storm in the sky | Castform in your party | any time |
+| Tornadus | 55 | the storm in the sky | Castform in your party; after you have caught Thundurus | any time |
+| Landorus | 55 | the storm in the sky | Tornadus and Thundurus in your party | any time |
+| Zekrom | 55 | Fabled Cave (inside) | a Pokémon at Lv. 100 in your party | any time |
+| Reshiram | 55 | Fabled Cave (inside) | a Pokémon at Lv. 100 in your party; after you have caught Zekrom | any time |
+| Kyurem | 55 | Gnarled Den (inside) | Reshiram and Zekrom in your party | any time |
+| Cresselia | 55 | Crescent Isle | - | on the days Crescent Isle is out |
+| Mesprit | 55 | Nameless Cavern (inside) | three Pokémon in your party with the highest friendship (255) | 4:00 to 19:59 |
+| Uxie | 55 | Nameless Cavern (inside) | three Pokémon in your party with the highest friendship (255) | 20:00 to 20:59 |
+| Azelf | 55 | Nameless Cavern (inside) | three Pokémon in your party with the highest friendship (255) | 21:00 to 3:59 |
+| Cobalion | 55 | Pathless Plain | three Pokémon in your party with all their EVs (510 each) | Sundays, Wednesdays or Fridays |
+| Terrakion | 55 | Pathless Plain | three Pokémon in your party with all their EVs (510 each) | Tuesdays or Saturdays |
+| Virizion | 55 | Pathless Plain | three Pokémon in your party with all their EVs (510 each) | Mondays or Thursdays |
+| Raikou | 55 | Trackless Forest | Lugia or Ho-Oh in your party; while Raikou still roams Hoenn | :00 to :19 past every hour |
+| Entei | 55 | Trackless Forest | Lugia or Ho-Oh in your party; while Entei still roams Hoenn | :20 to :39 past every hour |
+| Suicune | 55 | Trackless Forest | Lugia or Ho-Oh in your party; while Suicune still roams Hoenn | :40 to :59 past every hour |
+
+**When you ride Latios:**
+
+| Pokémon | Level | Where | You need | When |
+|---|---|---|---|---|
+| Palkia | 55 | the rift in the sky | Uxie, Mesprit and Azelf in your party | any time |
+| Dialga | 55 | the rift in the sky | Uxie, Mesprit and Azelf in your party; after you have caught Palkia | any time |
+| Giratina | 55 | the rift in the sky | Dialga and Palkia in your party | any time |
+| Tornadus | 55 | the storm in the sky | Castform in your party | any time |
+| Thundurus | 55 | the storm in the sky | Castform in your party; after you have caught Tornadus | any time |
+| Landorus | 55 | the storm in the sky | Tornadus and Thundurus in your party | any time |
+| Reshiram | 55 | Fabled Cave (inside) | a Pokémon at Lv. 100 in your party | any time |
+| Zekrom | 55 | Fabled Cave (inside) | a Pokémon at Lv. 100 in your party; after you have caught Reshiram | any time |
+| Kyurem | 55 | Gnarled Den (inside) | Reshiram and Zekrom in your party | any time |
+| Cresselia | 55 | Crescent Isle | - | on the days Crescent Isle is out |
+| Mesprit | 55 | Nameless Cavern (inside) | three Pokémon in your party with the highest friendship (255) | 4:00 to 19:59 |
+| Uxie | 55 | Nameless Cavern (inside) | three Pokémon in your party with the highest friendship (255) | 20:00 to 20:59 |
+| Azelf | 55 | Nameless Cavern (inside) | three Pokémon in your party with the highest friendship (255) | 21:00 to 3:59 |
+| Cobalion | 55 | Pathless Plain | three Pokémon in your party with all their EVs (510 each) | Sundays, Wednesdays or Fridays |
+| Terrakion | 55 | Pathless Plain | three Pokémon in your party with all their EVs (510 each) | Tuesdays or Saturdays |
+| Virizion | 55 | Pathless Plain | three Pokémon in your party with all their EVs (510 each) | Mondays or Thursdays |
+| Raikou | 55 | Trackless Forest | Lugia or Ho-Oh in your party; while Raikou still roams Hoenn | :00 to :19 past every hour |
+| Entei | 55 | Trackless Forest | Lugia or Ho-Oh in your party; while Entei still roams Hoenn | :20 to :39 past every hour |
+| Suicune | 55 | Trackless Forest | Lugia or Ho-Oh in your party; while Suicune still roams Hoenn | :40 to :59 past every hour |
 
 ## Other legendaries
 
